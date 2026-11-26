@@ -31,3 +31,4 @@ The site creates its own database tables the first time it starts. There is noth
 
 ## For developers
 - `npm install`, `npm test` (123 checks, no database needed), `npm run build:preview` (in-browser demo with sample data).
+"# School-result" 
